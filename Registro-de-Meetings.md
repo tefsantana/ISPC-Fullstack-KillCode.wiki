@@ -9,5 +9,5 @@
 ### 2. **24/09**: Daily del Sprint 0.
 
 - A raíz de una observación más detallada de la plataforma, aprendimos a implementar **Tasks** dentro de las Issues, por lo cual implementamos más historias de usuario dentro del Sprint 0 y con sus tareas respectivas. 
-- Completamos el documento IEEE830, el cual fue subido al repositorio desde la rama ```main``` y empezamos a presentar diferentes propuestas de diseños de pantallas UX/UI y prototipado de la página web que vamos a crear en los próximos sprints. 
+- Completamos el **documento IEEE830**, el cual fue subido al repositorio desde la rama ```main``` y empezamos a presentar diferentes propuestas de diseños de pantallas UX/UI y prototipado de la página web que vamos a crear en los próximos sprints. 
 - También creamos el archivo que nos permitirá idear nuestro [mapa de sitio](https://app.moqups.com/6yRhOEI6QyUNyJRdekFVyL1BGcsiEF23/view/page/aa9df7b72).
