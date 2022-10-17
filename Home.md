@@ -1,1 +1,14 @@
-Welcome to the ISPC-Fullstack-KillCode wiki!
+# Wiki de KillCode
+#### Somos un grupo de estudiantes de la tecnicatura en Desarrollo Web de [ISPC](https://www.ispc.edu.ar/), actualmente cursando Programación Full Stack.
+#### En esta oportunidad estuvimos desarrollando un sitio web con especialidad en Plataforma de Recibos de Sueldo.
+
+## Documentación
+Estaremos documentando todos los diagramas que realizamos. Estos mismos diagramas se encuentran en el repositorio en la carpeta ```documentation```.
+### - Diagrama MVC (Modelo - Vista - Controlador)
+
+![Diagrama MVC KillCode](https://user-images.githubusercontent.com/83146564/196087929-48f01e4c-b7d8-44a4-85ad-5845d1135e8f.png)
+
+### - Diagrama de Modelado de Base de Datos
+
+![Modelado BD KillCode](https://user-images.githubusercontent.com/83146564/196087967-b53d8b6c-726a-4033-a4e9-24a1551109db.png)
+
