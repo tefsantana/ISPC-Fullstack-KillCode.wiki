@@ -2,6 +2,9 @@
 #### Somos un grupo de estudiantes de la tecnicatura en Desarrollo Web de [ISPC](https://www.ispc.edu.ar/), actualmente cursando Programación Full Stack.
 #### En esta oportunidad estuvimos desarrollando un sitio web con especialidad en Plataforma de Recibos de Sueldo.
 
+## Projecto 
+El ```proyecto``` se encuentra [aquí](https://github.com/users/tefsantana/projects/1), es un tablero Kanban en donde estuvimos utilizando las ```issues``` ([ver más](https://github.com/tefsantana/ISPC-Fullstack-KillCode/issues)) que creamos con sus respectivas ```tasks```. Las tasks se encuentran dentro de las issues en este caso. Lo realizamos de esta manera para organizarnos mejor.
+
 ## Documentación
 Estaremos documentando todos los diagramas que realizamos. Estos mismos diagramas se encuentran en el repositorio en la carpeta ```documentation```.
 ### - Diagrama MVC (Modelo - Vista - Controlador)
