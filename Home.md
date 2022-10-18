@@ -10,13 +10,22 @@ Estaremos documentando todos los diagramas que realizamos. Estos mismos diagrama
 
 ### - Mapa de Sitio
 
-![Mapa de sitio](https://user-images.githubusercontent.com/83146564/196090564-1846a12e-ead8-475a-b0be-ea84c1d525cb.png)
+![Mapa de sitio](https://user-images.githubusercontent.com/83146564/196342059-3c07d7c2-146b-4f02-9e63-193edcc43e96.png)
+
+### - Modelo de Datos Conceptual -> Diagrama Entidad Relación (DER)
+
+![Diagrama Entidad Relacion Conceptual](https://user-images.githubusercontent.com/83146564/196342578-7df5ab29-4a15-49ab-a997-2effef7848aa.png)
+
+### - Modelo de Datos Lógico -> Diagrama Entidad Relación (3ra forma normal)
+
+![Modelado BD KillCode](https://user-images.githubusercontent.com/83146564/196342078-9680ad13-393c-4ab9-bdc6-1cff46e9280d.png)
+
+### - Diagrama de Clases
+
+![Diagrama de clases](https://user-images.githubusercontent.com/83146564/196342555-90ab127d-1c08-41df-a986-18bfe4bc13a0.png)
 
 ### - Diagrama MVC (Modelo - Vista - Controlador)
 
 ![Diagrama MVC KillCode](https://user-images.githubusercontent.com/83146564/196087929-48f01e4c-b7d8-44a4-85ad-5845d1135e8f.png)
 
-### - Diagrama Entidad Relación (3ra forma normal)
-
-![Modelado BD KillCode](https://user-images.githubusercontent.com/83146564/196087967-b53d8b6c-726a-4033-a4e9-24a1551109db.png)
 
