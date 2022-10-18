@@ -16,7 +16,7 @@ Estaremos documentando todos los diagramas que realizamos. Estos mismos diagrama
 
 ![Diagrama MVC KillCode](https://user-images.githubusercontent.com/83146564/196087929-48f01e4c-b7d8-44a4-85ad-5845d1135e8f.png)
 
-### - Diagrama de Modelado de Base de Datos
+### - Diagrama Entidad Relación (3ra forma normal)
 
 ![Modelado BD KillCode](https://user-images.githubusercontent.com/83146564/196087967-b53d8b6c-726a-4033-a4e9-24a1551109db.png)
 
