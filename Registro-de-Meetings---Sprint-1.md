@@ -13,3 +13,7 @@
 - Definimos estilos y tareas nuevas que entraron en el Sprint, las cuales son realizar modelado de Base de Datos y realizar el Modelo Vista Controlador (MVC) del Backend.
 - Nos encargamos de dividirnos las tareas para hacer el modelado y el MVC.
 - Nos repartimos el maquetado y estilizado del Login, Registro y Home.
+
+### 3. **17/10**: Retro del Sprint 1:
+- Revisamos las tareas faltantes y puntos de dolor en los desarrollos que realizamos,
+- Reasignamos tareas.
