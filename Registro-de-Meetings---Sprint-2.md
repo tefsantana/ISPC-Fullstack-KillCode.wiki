@@ -1,3 +1,7 @@
+## Meetings:
+
+### SPRINT 2
+
 ### 3. **17/10**: Planning del Sprint 2:
 - Revisamos las tareas por hacer, cuáles se llevarán a cabo, a cuáles darles más importancia durante el sprint y tomar en cuenta los puntos del dolor de la Retro del Sprint 1.
 - Definimos hacer una estandarización de estilos, emprolijar subdivisión de carpetas, terminar de definir bien todos los diagramas que tenemos y continuar con las tareas del Sprint 2.
