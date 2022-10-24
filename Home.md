@@ -22,7 +22,7 @@ Estaremos documentando todos los diagramas que realizamos. Estos mismos diagrama
 
 ### - Diagrama de Clases
 
-![Diagrama de clases](https://user-images.githubusercontent.com/83146564/196342555-90ab127d-1c08-41df-a986-18bfe4bc13a0.png)
+![Diagrama de clases](![image](https://user-images.githubusercontent.com/83146564/197644246-133dc913-697e-4be1-b99a-3f3adf65f3da.png))
 
 ### - Diagrama MVC (Modelo - Vista - Controlador)
 
