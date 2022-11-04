@@ -11,6 +11,6 @@
 - Nos reunimos para ver si alguno tenía incidencias. A través de distintas respuestas en el foro de ISPC decidimos cambiar los diagramas y optimizarlos.
 - Conversamos más sobre la estandarización de estilos.
 
-### 2. **31/10**: Daily del Sprint 2:
+### 3. **31/10**: Daily del Sprint 2:
 - Nos reunimos para conversar sobre la presentación del video. Discutimos que cada uno debe mostrar su parte y como Scrum Master tengo que juntarlos para terminar la presentación.
 - En este caso no habían incidencias ni bloqueantes, por lo que fue una daily meeting corta.
