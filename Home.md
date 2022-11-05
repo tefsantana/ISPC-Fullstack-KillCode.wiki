@@ -14,11 +14,11 @@ Estaremos documentando todos los diagramas que realizamos. Estos mismos diagrama
 
 ### - Modelo de Datos Conceptual -> Diagrama Entidad Relación (DER)
 
-![Diagrama Entidad Relacion Conceptual](https://user-images.githubusercontent.com/83146564/196342578-7df5ab29-4a15-49ab-a997-2effef7848aa.png)
+![image](https://user-images.githubusercontent.com/83146564/200093700-f5ee57d6-9028-4b57-ae93-671fcd750808.png)
 
 ### - Modelo de Datos Lógico -> Diagrama Entidad Relación (3ra forma normal)
 
-![Modelado BD KillCode](https://user-images.githubusercontent.com/83146564/196342078-9680ad13-393c-4ab9-bdc6-1cff46e9280d.png)
+![image](https://user-images.githubusercontent.com/83146564/200093710-11855a17-8418-49f1-afdb-04381cffb0a0.png)
 
 ### - Diagrama de Clases
 
