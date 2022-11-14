@@ -5,7 +5,7 @@
 ## Proyecto 
 El ```proyecto``` se encuentra [aquí](https://github.com/users/tefsantana/projects/1), es un tablero Kanban en donde estuvimos utilizando las ```issues``` ([ver más](https://github.com/tefsantana/ISPC-Fullstack-KillCode/issues)) que creamos con sus respectivas ```tasks```. Las tasks se encuentran dentro de las issues en este caso. Lo realizamos de esta manera para organizarnos mejor.
 
-A continuación se encuentra el video demo de nuestro repositorio: [link al video.](https://drive.google.com/file/d/1-EQ5pS8NxFpRWFQ_X8PBzAg_kDwlhxau/view?usp=sharing)
+### A continuación se encuentra el video demo de nuestro repositorio: [link al video.](https://drive.google.com/file/d/1-EQ5pS8NxFpRWFQ_X8PBzAg_kDwlhxau/view?usp=sharing)
 
 ## Documentación
 Estaremos documentando todos los diagramas que realizamos. Estos mismos diagramas se encuentran en el repositorio en la carpeta ```documentation```.
